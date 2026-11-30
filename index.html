@@ -8,22 +8,21 @@
 </head>
 <body>
 
-    <header>
-        <img src="images/Pizza Logo.jpg" alt="Inferno Pizza Co. logo" width="160">
-        <nav>
-           <nav>
-   <nav>
-    <a href="index.html">Home</a>
-    <a href="pizza.html">Pizza</a>
-    <a href="pasta.html">Pasta</a>
-    <a href="wings.html">Wings</a>
-    <a href="pizza melts.html">Melts</a>
-    <a href="desserts.html">Desserts</a>
-    <a href="dipping sauces.html">Dipping Sauces</a>
-</nav>
-</nav>
-        </nav>
-    </header>
+    <header class="inferno-header">
+    <a class="inferno-logo" href="index.html">
+        <img src="images/Pizza Logo.jpg" alt="Inferno Pizza Co. home" width="88">
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="pizza.html">Pizza</a>
+        <a href="pasta.html">Pasta</a>
+        <a href="wings.html">Wings</a>
+        <a href="pizza melts.html">Melts</a>
+        <a href="desserts.html">Desserts</a>
+        <a href="dipping sauces.html">Dipping Sauces</a>
+    </nav>
+</header>
 
     <main>
        <section>
@@ -33,18 +32,48 @@
     
         
         
-        <section class="hero">
-    <div class="hero-text">
-        <p class="eyebrow">Fresh pizza. Serious heat.</p>
-        <h1>Welcome to Inferno Pizza Co.</h1>
-        <p>Where the pizza’s hot and the fire alarm’s just being dramatic.</p>
-     
+       <section class="hero" id="featured-menu" aria-label="Featured menu items">
+    <div class="hero-text" aria-live="polite">
+        <p class="eyebrow">Inferno Pizza Co.</p>
+        <h1 id="feature-title">Fresh pizza. Serious heat.</h1>
+        <p id="feature-description">Where the pizza’s hot and the fire alarm’s just being dramatic.</p>
+        <a class="button" id="feature-link" href="pizza.html">View Pizza Menu</a>
     </div>
+
+    <div class="hero-gallery">
+    <img id="feature-photo" src="images/Inferno Jalapeno.jpg"
+         alt="The Inferno pizza with pepperoni and jalapeños">
+</div>
+        <div class="hero-controls" id="feature-controls" hidden>
+            <button type="button" id="feature-prev" aria-label="Previous slide">←</button>
+            <button type="button" id="feature-next" aria-label="Next slide">→</button>
+        </div>
+    </div>
+</section>
     
-    <img class="hero-pizza"
-     src="images/buffalo drizzle pizza .jpg"
-     alt="Buffalo pepperoni pizza"
-     width="800">
+
+
+     <section id="find-your-heat" class="heat-finder">
+    <details id="find-your-heat" class="heat-finder">
+    <summary>🍕 Find Your Heat</summary>
+    <div class="heat-chat">
+        <div class="bot-greeting">
+    <span class="bot-avatar" aria-hidden="true"></span>
+    <p><strong>Inferno Pizza Bot:</strong> Hey! How spicy do you like your pizza?</p>
+</div>
+        <button type="button" data-heat="mild">Mild</button>
+        <button type="button" data-heat="medium">Medium</button>
+        <button type="button" data-heat="extra-hot">Extra Hot</button>
+        <form id="heat-question-form">
+    <label for="heat-question">Ask about our pizzas</label>
+    <input id="heat-question" type="text"
+           placeholder="Spicy, no pepperoni?" required>
+    <button type="submit">Send</button>
+</form>
+        <p id="heat-result" aria-live="polite"></p>
+    </div>
+</details>
+</section>
      
 
 </section>
@@ -74,7 +103,8 @@
       <p>Sunday: 12 PM–8 PM</p>
     </div>
   </div>
-
+  <script src="hero-slideshow.js"></script>
+<script src="heat-draft/find-your-heat.js"></script>
   <p class="footer-bottom">© 2026 Inferno Pizza Co. All rights reserved.</p>
 </footer>
 
